@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+  <com.google.android.material.textfield.TextInputLayout
+      style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="ข้อความแถบล่าง เช่น วิชาเครื่องเสียง สัปดาห์ที่ 5">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/editBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:maxLength="80" />
+  </com.google.android.material.textfield.TextInputLayout>
+
+  <com.google.android.material.materialswitch.MaterialSwitch
+      android:id="@+id/switchBanner"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:text="แสดงแถบข้อความ" />
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="12dp"
+      android:gravity="center_vertical"
+      android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_card"
+        android:contentDescription="โลโก้"
+        android:padding="4dp"
+        android:scaleType="fitCenter" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPickLogo"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="เลือกรูปโลโก้" />
+  </LinearLayout>
+
+  <com.google.android.material.materialswitch.MaterialSwitch
+      android:id="@+id/switchLogo"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:text="แสดงโลโก้ (มุมซ้ายบน)" />
+
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:text="แนะนำโลโก้ไฟล์ PNG พื้นใส"
+      android:textSize="12sp" />
+</LinearLayout>

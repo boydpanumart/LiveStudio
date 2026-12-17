@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+  <SurfaceView
+      android:id="@+id/surfaceView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="top|start"
+      android:layout_margin="16dp"
+      android:gravity="center_vertical"
+      android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_pill_idle"
+        android:paddingStart="14dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="6dp"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtBitrate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_pill_idle"
+        android:paddingStart="12dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="6dp"
+        android:textColor="@android:color/white"
+        android:textSize="13sp"
+        android:visibility="gone" />
+  </LinearLayout>
+
+  <ImageButton
+      android:id="@+id/btnClose"
+      android:layout_width="44dp"
+      android:layout_height="44dp"
+      android:layout_gravity="top|end"
+      android:layout_margin="12dp"
+      android:background="@drawable/bg_circle_dark"
+      android:contentDescription="ออก"
+      android:src="@drawable/ic_close" />
+
+  <TextView
+      android:id="@+id/txtZoom"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center"
+      android:background="@drawable/bg_pill_idle"
+      android:paddingStart="18dp"
+      android:paddingTop="8dp"
+      android:paddingEnd="18dp"
+      android:paddingBottom="8dp"
+      android:textColor="@android:color/white"
+      android:textSize="20sp"
+      android:textStyle="bold"
+      android:visibility="gone" />
+
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="bottom|center_horizontal"
+      android:layout_marginBottom="16dp"
+      android:background="@drawable/bg_bar"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:paddingStart="6dp"
+      android:paddingTop="8dp"
+      android:paddingEnd="6dp"
+      android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/btnSwitch"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_switch"
+        android:text="สลับกล้อง" />
+
+    <TextView
+        android:id="@+id/btnSource"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_videocam"
+        android:text="กล้องมือถือ" />
+
+    <TextView
+        android:id="@+id/btnMic"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_mic"
+        android:text="ไมค์" />
+
+    <FrameLayout
+        android:id="@+id/btnLive"
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/bg_live_idle"
+        android:clickable="true"
+        android:contentDescription="เริ่มหรือหยุดไลฟ์"
+        android:focusable="true">
+
+      <TextView
+          android:id="@+id/txtLive"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:text="ไลฟ์"
+          android:textColor="@android:color/white"
+          android:textSize="17sp"
+          android:textStyle="bold" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/btnRecord"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_record"
+        android:text="อัดคลิป" />
+
+    <TextView
+        android:id="@+id/btnFlash"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_flash_off"
+        android:text="ไฟฉาย" />
+
+    <TextView
+        android:id="@+id/btnOverlay"
+        style="@style/CtrlButton"
+        android:drawableTop="@drawable/ic_text"
+        android:text="โลโก้/ข้อความ" />
+  </LinearLayout>
+</FrameLayout>

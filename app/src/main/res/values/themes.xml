@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.LiveStudio" parent="Theme.Material3.Dark.NoActionBar">
+    <item name="colorPrimary">@color/live_red</item>
+    <item name="colorOnPrimary">@android:color/white</item>
+    <item name="colorSecondaryContainer">#4A1E24</item>
+    <item name="colorOnSecondaryContainer">#FFDADB</item>
+    <item name="android:windowBackground">@color/bg</item>
+  </style>
+
+  <style name="Theme.LiveStudio.Fullscreen">
+    <item name="android:windowBackground">@android:color/black</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+  </style>
+
+  <style name="StepTitle">
+    <item name="android:layout_width">wrap_content</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:layout_marginTop">22dp</item>
+    <item name="android:layout_marginBottom">6dp</item>
+    <item name="android:textColor">@color/text</item>
+    <item name="android:textSize">17sp</item>
+    <item name="android:textStyle">bold</item>
+  </style>
+
+  <style name="CtrlButton">
+    <item name="android:layout_width">58dp</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:gravity">center</item>
+    <item name="android:drawablePadding">3dp</item>
+    <item name="android:textColor">@android:color/white</item>
+    <item name="android:textSize">10sp</item>
+    <item name="android:maxLines">2</item>
+    <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    <item name="android:clickable">true</item>
+    <item name="android:focusable">true</item>
+    <item name="android:paddingTop">4dp</item>
+    <item name="android:paddingBottom">4dp</item>
+  </style>
+</resources>
